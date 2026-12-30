@@ -47,4 +47,4 @@ npm run dev
 Then open the link shown in the terminal, usually http://localhost:5173.
 
 ## Contact
-victorkichwen@gmail.com
+vkipchirchir582@gmail.com
