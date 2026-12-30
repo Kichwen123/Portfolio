@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* lets the toggle control every dark: class */
+@custom-variant dark (&:where(.dark, .dark *));
+
+html { scroll-behavior: smooth; }
+section[id], footer[id] { scroll-margin-top: 4rem; }
